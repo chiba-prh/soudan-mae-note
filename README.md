@@ -89,6 +89,8 @@ Instagram側の集計刻みは経過で粗くなる（30分→6時間→12時間
     — 投稿キューの採点
   - [research/follow_conversion_test_20261221.md](research/follow_conversion_test_20261221.md)
     — フォロー転換テストの設計
+  - [research/production_method_20261224.md](research/production_method_20261224.md)
+    — リールの作り方（音声は VOICEVOX:青山龍星、映像の仕組み）と、Claudeで作れるようになった時期
   - 図：[配信スピード](research/distribution_speed_20261224.png)／
     [伸びの停止×スキップ率](research/skip_cross_20261224.png)／
     [階段下の伸び（時刻）](research/kaidan_growth_clock_20261224.png)
