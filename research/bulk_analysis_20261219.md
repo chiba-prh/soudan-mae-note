@@ -1,6 +1,6 @@
 # 一括分析：規模正規化＋失敗事例込みの仮説抽出（2026-12-19）
 
-取得・集計はプログラム側（[ig_bulk.py](sandbox://workspace/new_account/research/tools/ig_bulk.py)）、
+取得・集計はプログラム側（[ig_bulk.py](tools/ig_bulk.py)）、
 解釈のみLLM。生データ：`research/tools/data/posts_20261219.csv`（2,831行）、
 要約：`research/tools/data/summary_20261219.md`。
 

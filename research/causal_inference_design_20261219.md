@@ -2,7 +2,7 @@
 
 作成：2026-12-19  
 対象：@soudan_mae_note（フォロワー2人、1日1本投稿）  
-関連：[haru_type_reproducibility_log.md](sandbox://workspace/new_account/research/haru_type_reproducibility_log.md)／[ai_label_accounts_analysis_20261219.md](sandbox://workspace/new_account/research/ai_label_accounts_analysis_20261219.md)
+関連：[haru_type_reproducibility_log.md](haru_type_reproducibility_log.md)／[ai_label_accounts_analysis_20261219.md](ai_label_accounts_analysis_20261219.md)
 
 ## 0. 結論：何を目指し、何を目指さないか
 
